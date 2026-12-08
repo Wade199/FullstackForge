@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Spring Boot 4.2.0 disponible",
+        "summary": "Spring Boot 4.2.0 a été publié avec la dépréciation de l'infrastructure RestTemplate au profit de RestTestClient, un support AMQP 1.0 et un démarrage plus rapide des jars exécutables.",
+        "url": "https://spring.io/blog/2026/10/23/spring-boot-4-2-0-RC1-available-now/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "DSPy 3.5.0 publié",
+        "summary": "Le framework DSPy, qui structure la programmation de pipelines LLM plutôt que le prompting manuel, est passé en version 3.5.0 le 10 novembre 2026.",
+        "url": "https://enterprisedna.co/directories/open-source/dspy"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "Montée du RAG agentique basé sur la lecture de documents entiers",
+        "summary": "Une approche émergente fait lire et chercher des documents entiers par un agent, en alternative au découpage chunk-and-embed classique du RAG.",
+        "url": "https://www.deeplearning.ai/the-batch/tag/nov-13-2026"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Docker publie un catalogue de plus de 1000 images conteneurs durcies",
+        "summary": "Docker a rendu disponible gratuitement, sous licence open source, un catalogue de plus de 1000 images conteneurs durcies par défaut.",
+        "url": "https://cloudnativenow.com/category/topics/container-ecosystems/"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Correctifs de sécurité Django 6.1.4, 6.0.11 et 5.2.20",
+        "summary": "Django a publié le 2 décembre 2026 des correctifs couvrant sept vulnérabilités, dont une injection SQL non authentifiée critique et une faille haute sévérité dans son composant géospatial.",
+        "url": "https://techjacksolutions.com/scc-intel/django-security-releases-6-1-4-6-0-11-and-5-2-20-address-seven-vulnerabilities-including-server-side-file-write-and-sql-injection/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "PHP 8.6.0 publié",
+        "summary": "PHP 8.6.0, la release annuelle majeure du langage, est sortie le 19 novembre 2026 avec notamment l'application partielle de fonctions, des valeurs par défaut pour les propriétés readonly et une fonction clamp().",
+        "url": "https://phoronix.com/news/PHP-8.6-Released"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "API Platform 5.1 en version alpha",
+        "summary": "Le package d'intégration Symfony d'API Platform a publié une version 5.1.0-alpha.1 le 3 décembre 2026.",
+        "url": "https://root.packagist.org/packages/api-platform/symfony"
+      }
+    ]
+  },
+  {
     "date": "2026-10-16",
     "items": [
       {
