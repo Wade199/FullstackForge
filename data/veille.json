@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-09",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Spring Boot 4.2.0 passe en disponibilité générale",
+        "summary": "Spring Boot 4.2.0 a atteint sa disponibilité générale le 19 novembre 2026, avec le support d'AMQP 1.0 et la dépréciation de l'infrastructure RestTemplate.",
+        "url": "https://levelup.gitconnected.com/springboot-4-2-has-been-officially-released-im-stunned-20ec25e5b174"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "LangChain lève 300 millions de dollars à une valorisation de 3 milliards",
+        "summary": "LangChain a bouclé un tour de série C de 300 millions de dollars mené par CapitalG, valorisant la société à 3 milliards de dollars, avec plus de 7000 organisations utilisant sa plateforme LangSmith.",
+        "url": "https://ventureburn.com/langchain-raises-300-million-to-scale-ai-tooling-platform/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Aperçu de Kubernetes v1.38, prévu le 16 décembre 2026",
+        "summary": "Le blog officiel Kubernetes a publié un aperçu de la version 1.38, attendue le 16 décembre 2026 avec environ 69 améliorations, dont des cgroups inscriptibles pour conteneurs non privilégiés et la compression d'objets etcd en alpha.",
+        "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Python 3.16.0 alpha 3 attendue le 15 décembre 2026",
+        "summary": "Selon le calendrier de release officiel (PEP 826), la troisième alpha de Python 3.16 est prévue le 15 décembre 2026, avant une beta 1 en mai 2027 et une sortie finale en octobre 2027.",
+        "url": "https://peps.python.org/pep-0826"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "Symfony publie des correctifs de sécurité sur ses branches maintenues",
+        "summary": "Symfony a publié le 25 novembre 2026 plusieurs correctifs de sécurité répartis sur ses branches actives, notamment dans les composants Mailer, Mime, HttpKernel et Validator.",
+        "url": "https://www.symfony.com/blog/category/security-advisories"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "items": [
       {
