@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-10",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Formation du JDK 29 Expert Group",
+        "summary": "Le JDK 29 Expert Group a été constitué avec des représentants d'Azul, Oracle, de l'Eclipse Foundation et de SAP, tandis que JDK 28 est entré en Rampdown Phase One.",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "AWS positionne les agents IA comme nouveaux clients du cloud lors de re:Invent",
+        "summary": "Lors de re:Invent 2026, AWS a présenté les agents IA comme une nouvelle catégorie de clients du cloud et lancé des Agent Plugins fournissant des compétences de déploiement spécialisées aux agents de développement.",
+        "url": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Kubernetes 1.38 : 69 améliorations et 20 feature gates supprimés avant la sortie du 16 décembre",
+        "summary": "Une analyse de la prévisualisation officielle de Kubernetes 1.38, attendu le 16 décembre 2026, recense 69 améliorations dont 18 à portée sécurité, le passage en bêta par défaut du support TLS pour les sondes gRPC, et la suppression de 20 feature gates.",
+        "url": "https://www.sysdig.com/blog/kubernetes-1-38-new-security-features"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "items": [
       {
