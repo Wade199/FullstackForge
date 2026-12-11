@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "JDK 28 : Lazy Constants proposées, dernière release Spring for Apache Pulsar",
+        "summary": "Le JEP sur les Lazy Constants a été proposé pour intégration au JDK 28, tandis que Spring for Apache Pulsar 2.0.8 constitue la dernière version publiée sous l'écosystème Spring.",
+        "url": "https://infoq.com/news/2026/11/java-news-roundup-nov09-2026"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "Claude Managed Agents disponibles en preview publique sur Amazon Bedrock",
+        "summary": "Anthropic a lancé le 2 décembre 2026 une preview publique de ses Managed Agents sur Amazon Bedrock, un service hébergeant et gérant l'exécution d'agents sans gestion manuelle du sandboxing.",
+        "url": "https://aws.amazon.com/blogs/aws/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "LangChain ajoute des modèles de décision typés à son orchestration d'agents",
+        "summary": "Le 11 novembre 2026, LangChain a publié @langchain/core 1.4 avec des « decision models » et langchain 1.6.5 avec des middlewares de décision, permettant de router ou d'escalader des tâches sans appel complet à un LLM génératif.",
+        "url": "https://docs.langchain.com/oss/javascript/releases/changelog/index.html"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Kubernetes 1.38 : release candidate publiée avant la sortie du 16 décembre",
+        "summary": "Le v1.38.0-rc.0 de Kubernetes a été publié le 3 décembre 2026 en amont de la sortie stable prévue le 16 décembre ; cette version imposera aux runtimes de conteneurs de signaler leur cgroup driver via le CRI et supprimera plusieurs variables d'environnement d'opt-out WebSocket de kubectl.",
+        "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "items": [
       {
