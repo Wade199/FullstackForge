@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-12",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Fin de vie de Spring Boot 4.0 fixée au 31 décembre 2026",
+        "summary": "Spring Boot 4.0 cesse de recevoir des correctifs open source à compter du 31 décembre 2026, date à laquelle Spring Security 7.0 et Spring Data 2025.1 atteignent également leur fin de vie open source.",
+        "url": "https://www.herodevs.com/blog-posts/spring-boot-4-0-end-of-life"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "LlamaIndex publie Workflows 1.0, un framework autonome pour les systèmes agentiques",
+        "summary": "LlamaIndex a annoncé la version 1.0 de Workflows, un framework léger distribué séparément, destiné à la construction de systèmes agentiques multi-étapes.",
+        "url": "https://www.llamaindex.ai/blog/announcing-workflows-1-0-a-lightweight-framework-for-agentic-systems"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "LangGraph passe en version 1.2.23",
+        "summary": "LangGraph a publié la version 1.2.23, corrigeant des conditions de concurrence (race conditions) affectant la validation des schémas dynamiques.",
+        "url": "https://releasebot.io/updates/langchain-ai/langgraph"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Python 3.14.11 disponible",
+        "summary": "Python 3.14.11, onzième version de maintenance de la branche 3.14, a été publiée le 8 décembre 2026 ; elle permet au débogueur pdb de s'attacher à distance à un processus Python en cours d'exécution et remplace la signature PGP des archives de release par Sigstore.",
+        "url": "https://www.python.org/downloads/release/python-31411/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "items": [
       {
