@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Spring Boot 4.2 atteint la disponibilité générale",
+        "summary": "Spring Boot 4.2 est passé en version stable (GA) mi-novembre 2026, avec la dépréciation de l'infrastructure RestTemplate au profit de RestTestClient et la prise en charge de GraalVM 25 pour la génération d'images natives.",
+        "url": "https://docs.spring.io/spring-boot/4.2/system-requirements.html"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "LangChain remplace MultiServerMCPClient par MCPAdapter",
+        "summary": "LangChain a remplacé son client MultiServerMCPClient par un nouveau MCPAdapter pour la prise en charge du Model Context Protocol (MCP), standardisant la connexion des agents aux outils externes.",
+        "url": "https://docs.langchain.com/oss/python/releases/changelog.md"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Un agent IA relie Falco et Kyverno pour corriger les menaces Kubernetes",
+        "summary": "La CNCF a publié fin novembre 2026 la description d'un agent IA qui transforme les alertes runtime de Falco en correctifs Kyverno proposés, validés par Kyverno puis soumis à l'approbation humaine avant déploiement par la CI.",
+        "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Django publie un correctif de sécurité critique (6.1.4, 6.0.11, 5.2.20)",
+        "summary": "Le projet Django a publié le 2 décembre 2026 les versions 6.1.4, 6.0.11 et 5.2.20, corrigeant sept vulnérabilités dont une injection SQL dans les lookups range/in et une écriture de fichier côté serveur via RasterField.",
+        "url": "https://docs.djangoproject.com/en/stable/releases/6.1.4/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "Symfony 8.2 est disponible",
+        "summary": "Symfony 8.2 a été publié fin novembre 2026, avec un nouveau sérialiseur Messenger pour la messagerie inter-applications et des améliorations d'AssetMapper telles que le support de la subresource integrity et des paquets ESM bruts.",
+        "url": "https://symfony.com/releases/8.2"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "items": [
       {
