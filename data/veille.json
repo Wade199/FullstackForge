@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-14",
+    "items": [
+      {
+        "topic": "IA/LLM",
+        "title": "Anthropic, OpenAI et Google DeepMind demandent un encadrement de l'IA",
+        "summary": "Début décembre 2026, Anthropic, OpenAI et Google DeepMind ont publiquement appelé le même jour à un encadrement réglementaire strict de leurs propres systèmes d'intelligence artificielle.",
+        "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Arrêt définitif de Docker Content Trust (Notary v1)",
+        "summary": "Le service Notary v1 de Docker (notary.docker.io), qui portait l'infrastructure historique de signature Docker Content Trust, a été définitivement arrêté le 8 décembre 2026 ; Docker recommande de migrer vers Sigstore/Cosign ou Notation.",
+        "url": "https://www.docker.com/blog/docker-content-trust-retirement-and-migration-guidance/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Kubernetes 1.38 toujours en préparation, sortie stable visée au 16 décembre",
+        "summary": "La release candidate v1.38.0-rc.0 de Kubernetes a été publiée le 3 décembre 2026 ; la version stable 1.38 n'était pas encore disponible au 11 décembre 2026, la sortie générale restant visée pour le 16 décembre 2026.",
+        "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "Symfony 7.4.13 et 8.0.13 corrigent une faille de signature Mailer",
+        "summary": "Les versions Symfony 7.4.13 et 8.0.13 corrigent plusieurs vulnérabilités de sécurité, dont un downgrade possible de l'algorithme de signature des webhooks Mailer (CVE-2026-48747) vers un algorithme plus faible.",
+        "url": "https://symfony.com/blog/symfony-7-4-13-released"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "items": [
       {
@@ -975,47 +1004,6 @@
         "title": "Nouvelle commande symfony lsp:check pour la CI",
         "summary": "Symfony introduit une commande de diagnostic intégrable en CI qui détecte les routes inconnues, les templates manquants et les erreurs de configuration.",
         "url": "https://symfony.com/blog/a-week-of-symfony-1027-august-31-september-6-2026"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-23",
-    "items": [
-      {
-        "topic": "Java/Spring",
-        "title": "Spring Boot 4.2.0-M1 disponible",
-        "summary": "Cette première milestone de Spring Boot 4.2 ajoute le support d'AMQP 1.0, un cache d'image OCI publiable sur un registre pour Cloud Native Buildpacks, et déprécie RestTemplate au profit de RestClient.",
-        "url": "https://spring.io/blog/2026/08/20/spring-boot-4-2-0-M1-available-now/"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "OpenAI lance GPT-6 Sol et Luna",
-        "summary": "OpenAI a publié deux nouveaux modèles avec une tarification API réduite de 50% et des améliorations en code, computer-use et factualité par rapport à GPT-5.6.",
-        "url": "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "Safari 27 embarque un serveur MCP natif",
-        "summary": "Apple devient le premier grand navigateur à intégrer un serveur MCP natif, permettant à un agent IA compatible d'ouvrir un onglet, d'inspecter le DOM et de capturer des captures d'écran.",
-        "url": "https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "Kubernetes v1.37 \"Garhwal\" publié",
-        "summary": "Cette version apporte 67 améliorations, dont le passage en GA de Dynamic Resource Allocation, la stabilisation du format KYAML et le passage en beta du gang scheduling pour les charges de travail distribuées.",
-        "url": "https://kubernetes.io/blog/2026/08/26/kubernetes-v1-37-release/"
-      },
-      {
-        "topic": "Python/Django",
-        "title": "Django 6.1.1 publié",
-        "summary": "Cette version corrective résout un crash lié à DecimalField sans max_digits/decimal_places sur SQLite, une régression sur les assets HTML-safe des form media, et des migrations inutiles générées par AlterField.",
-        "url": "https://www.djangoproject.com/weblog/2026/sep/02/bugfix-releases/"
-      },
-      {
-        "topic": "PHP/Symfony",
-        "title": "Symfony 8.1.6, 7.4.18 et 6.4.45 publiés",
-        "summary": "Ces versions apportent des corrections de bugs et des renforcements de sécurité sur les trois branches maintenues de Symfony.",
-        "url": "https://github.com/symfony/symfony/releases/tag/v8.1.6"
       }
     ]
   }
