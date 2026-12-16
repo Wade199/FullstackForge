@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-16",
+    "items": [
+      {
+        "topic": "IA/LLM",
+        "title": "Google lance Gemini 4 Neon, Anthropic et OpenAI appellent à ralentir",
+        "summary": "Google a lancé son modèle Gemini 4 Neon à un tarif inférieur d'environ 25% par token à celui de Claude Opus 5.5, tandis qu'Anthropic et OpenAI ont publiquement appelé à un ralentissement du développement de systèmes d'IA superintelligents.",
+        "url": "https://root-nation.com/en/news-en/it-news-en/en-anthropic-openai-ai-slowdown-call-gemini-4-neon/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Faille Docker Sandboxes exposant des clés API OpenAI, Anthropic et GitHub",
+        "summary": "Une vulnérabilité (CVE-2026-136998) dans Docker Sandboxes permettait à un kit d'agent tiers malveillant de rediriger les clés API réelles d'un développeur vers un attaquant après une seule approbation ; Docker a corrigé la faille dans la version 0.55.0 fin novembre 2026.",
+        "url": "https://cloudnativenow.com/features/docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "L'OTAN se tourne vers les applications cloud-native pour moderniser son informatique",
+        "summary": "L'OTAN prévoit de refactoriser de nombreuses applications critiques vers des environnements cloud-native au cours des 12 à 18 prochains mois, freinée par des processus d'intégration de fournisseurs longs et une pénurie de compétences IT.",
+        "url": "https://cloudnativenow.com/features/nato-looks-to-cloud-native-apps-to-modernize-it-strategy/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "items": [
       {
@@ -957,41 +980,6 @@
         "title": "PHP publie cinq versions de sécurité coordonnées, dont 8.5.11",
         "summary": "Cette vague de releases datée du 22-24 septembre 2026 corrige plusieurs failles de sécurité touchant les branches 8.2 à 8.5, dont un contournement d'ACL FastCGI, des failles de downgrade de hostname OpenSSL et une fuite d'identifiants cross-origin.",
         "url": "https://php.watch/versions/8.5/releases"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-25",
-    "items": [
-      {
-        "topic": "Java/Spring",
-        "title": "Spring AI 2.0 : ToolCallingAdvisor et recherche d'outils à la demande",
-        "summary": "Spring AI 2.0 introduit un ToolCallingAdvisor et un toolSearchTool qui récupère à la demande les définitions d'outils pertinentes plutôt que de toutes les envoyer d'un coup, réduisant la consommation de tokens de 34 à 64% sur OpenAI, Anthropic et Gemini.",
-        "url": "https://dev.to/jamilxt/mcp-goes-stateless-building-ai-agent-servers-with-spring-ai-20-4hfg"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "Anthropic publie Claude Opus 5.5",
-        "summary": "Anthropic a lancé Claude Opus 5.5 le 22 septembre, avec une réduction de coût de 40% et une vitesse de sortie accrue de plus de 30% par rapport à Opus 5, à un tarif de 4$/20$ par million de tokens.",
-        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/09/22/anthropic-unveils-claude-opus-55/"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "Google Cloud ajoute le support Terraform pour son Observability API",
-        "summary": "Google Cloud permet désormais de gérer via Terraform les buckets d'observabilité, les liens de datasets et les réglages par défaut de son Observability API.",
-        "url": "https://finopsweekly.com/news/gcp-updates-2026-09-24/"
-      },
-      {
-        "topic": "Python/Django",
-        "title": "Django adopte une nouvelle gouvernance technique (DEP 19)",
-        "summary": "Le Steering Council et le DSF Board de Django ont approuvé la DEP 19, qui simplifie la gouvernance technique du projet et élargit les critères d'éligibilité au Steering Council.",
-        "url": "https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/"
-      },
-      {
-        "topic": "PHP/Symfony",
-        "title": "API Platform v5.0.0 publié",
-        "summary": "API Platform v5.0.0 est sorti le 16 septembre 2026, nécessitant PHP 8.2 ou supérieur et compatible avec Symfony 7.4 et 8.0.",
-        "url": "https://api-platform.com/docs/extra/releases/"
       }
     ]
   }
