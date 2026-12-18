@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-18",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "InfoQ note un connecteur IA pour TornadoVM et de nouveaux utilitaires Spring AI Agent",
+        "summary": "Le roundup Java d'InfoQ du 7 décembre 2026 mentionne, en complément des sorties GA déjà notées, un nouveau connecteur IA pour TornadoVM et de nouveaux utilitaires pour les agents dans Spring AI.",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "Anthropic sort Claude Duet de la phase de recherche préliminaire",
+        "summary": "Selon un récapitulatif hebdomadaire de l'actualité IA couvrant le 7 au 13 décembre 2026, Anthropic a fait sortir Claude Duet de sa phase de recherche préliminaire (research preview).",
+        "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Amazon EKS met fin au support standard de Kubernetes 1.34",
+        "summary": "Depuis le 2 décembre 2026, les clusters Amazon EKS exécutant encore Kubernetes 1.34 basculent sous le tarif de support étendu, cette version étant sortie du support standard.",
+        "url": "https://tech-insider.org/kubernetes-1-38-release-date-eks-aks-gke-upgrade-deadlines/"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Vote ouvert pour le Python Steering Council 2027",
+        "summary": "La période de vote pour élire les cinq membres du Python Steering Council pour le mandat 2027 s'est tenue du 2 au 16 décembre 2026, selon le calendrier officiel publié dans la PEP 8108.",
+        "url": "https://peps.python.org/pep-8108/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "items": [
       {
