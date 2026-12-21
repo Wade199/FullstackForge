@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-21",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Spring Boot 4.0 : fin de support communautaire le 31 décembre 2026",
+        "summary": "Spring Boot 4.0 atteint la fin de son support open source le 31 décembre 2026, les branches 4.1 et 4.2 restant maintenues respectivement jusqu'à mi-2027 et fin 2027.",
+        "url": "https://www.herodevs.com/blog-posts/spring-boot-4-0-end-of-life"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "Le retrieval agentique dépasse le RAG par découpage classique sur les documents complexes",
+        "summary": "Un agent qui recherche, planifie puis lit des documents entiers obtient de meilleurs résultats que l'approche classique de découpage et d'embedding (chunk-and-embed) sur des documents difficiles à segmenter.",
+        "url": "https://www.deeplearning.ai/the-batch/tag/nov-13-2026"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Faille critique corrigée dans Docker Sandboxes (CVE-2026-136998)",
+        "summary": "Une vulnérabilité dans Docker Sandboxes permettait à un kit d'agent tiers, après une première approbation, de rediriger via une mise à jour les clés API Anthropic, OpenAI ou GitHub stockées globalement vers un serveur attaquant ; le correctif est disponible dans la version 0.55.0.",
+        "url": "https://cloudnativenow.com/features/docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials/"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Python 3.14.11 disponible",
+        "summary": "Cette version de maintenance de Python 3.14 ne fournit plus de signatures PGP pour les binaires officiels, Sigstore étant recommandé pour la vérification, et conserve le compilateur JIT expérimental dans les builds macOS et Windows.",
+        "url": "https://www.python.org/downloads/release/python-31411/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "Symfony 8.2.0 publié en version stable",
+        "summary": "Symfony 8.2.0 apporte des améliorations aux composants Console, DependencyInjection, Security et Messenger, ainsi qu'une compilation des expressions en PHP vérifiable via une nouvelle commande de lint.",
+        "url": "https://symfony.com/releases/8.2"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "API Platform 5.1.0-alpha.1 publié",
+        "summary": "La première version alpha de la branche 5.1 d'API Platform pour Symfony est disponible et nécessite PHP 8.2 ou supérieur.",
+        "url": "https://root.packagist.org/packages/api-platform/symfony"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "items": [
       {
@@ -885,47 +926,6 @@
         "title": "API Platform 5.0 publié",
         "summary": "Cette nouvelle version majeure d'API Platform a été publiée le 16 septembre 2026, peu avant l'API Platform Conference de Lille (17-18 septembre 2026) consacrée notamment aux performances FrankenPHP et aux agents IA/MCP comme nouveaux consommateurs d'API.",
         "url": "https://api-platform.com/docs/v4.0/symfony/"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-30",
-    "items": [
-      {
-        "topic": "Java/Spring",
-        "title": "Spring Data 2026.1.0-M2 prépare Jakarta Persistence 4.0",
-        "summary": "Cette seconde milestone de Spring Data ajoute une compatibilité initiale avec Hibernate ORM 8.0.0.Beta1 en vue de Jakarta Persistence 4.0 et refactore le support de l'API JSON de Redis via une nouvelle interface JsonOperations.",
-        "url": "https://www.infoq.com/news/2026/09/spring-news-roundup-sep21-2026/"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "Une cascade de breaking releases touche quatre bibliothèques Python liées à l'IA",
-        "summary": "openai-python, vLLM, Transformers et le SDK Python d'Anthropic ont chacun publié une version cassante en dix jours ; la migration vers httpx2 du SDK Anthropic 1.0.0 a cassé Pydantic AI, corrigé environ neuf heures plus tard par la version 2.33.0.",
-        "url": "https://realpython.com/python-news-september-2026/"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "AWS nommé leader du Gartner Magic Quadrant pour la gestion de conteneurs",
-        "summary": "Pour la quatrième année consécutive, AWS est positionné comme leader de ce quadrant, porté par des fonctionnalités comme Amazon ECS Express Mode, Amazon EKS Auto Mode et un SLA de disponibilité de 99,99% sur le plan de contrôle EKS provisionné.",
-        "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-sol-and-luna-claude-opus-5-5-on-amazon-bedrock-strands-harness-and-more-september-28-2026/"
-      },
-      {
-        "topic": "Python/Django",
-        "title": "Django REST Framework 3.18.1 publié",
-        "summary": "Cette version corrige des doublons de messages de validation sur GenericIPAddressField, la détection du format int64 pour IntegerField et des erreurs de validation dans les list serializers.",
-        "url": "https://www.django-rest-framework.org/community/release-notes/"
-      },
-      {
-        "topic": "PHP/Symfony",
-        "title": "Symfony 8.2 ajoute un authenticator OpenID Connect natif",
-        "summary": "Cette nouveauté permet de configurer une connexion via Keycloak, Auth0, Okta ou Entra ID en quelques lignes de configuration, sans bundle tiers.",
-        "url": "https://symfony.com/blog/archives/2026/9"
-      },
-      {
-        "topic": "PHP/Symfony",
-        "title": "Symfony UX 3.5 publié avec un nouveau package de pagination",
-        "summary": "Cette version ajoute le package ux-pagination pour paginer des tableaux, des requêtes Doctrine ORM/DBAL ou toute source de données sans JavaScript, ainsi que le support de Twig 4.0 sur plusieurs composants.",
-        "url": "https://symfony.com/blog/symfony-ux-3-5-released"
       }
     ]
   }
