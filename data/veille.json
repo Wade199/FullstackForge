@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-27",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "JDK 28 entre en Rampdown Phase One",
+        "summary": "Le build 29 des early-access de JDK 28 a été publié mi-décembre 2026, marquant l'entrée en Rampdown Phase One, avec le JEP 548 (Vector API, treizième incubation) ciblé pour cette version prévue en mars 2027.",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "Google publie Gemini Helium",
+        "summary": "Google a mis en ligne le 18 décembre 2026 un nouveau modèle, Gemini Helium, positionné comme une option rapide et moins coûteuse, facturée 1,50 $ en entrée et 7,50 $ en sortie par million de tokens.",
+        "url": "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "DSPy 3.5.0 publié",
+        "summary": "Le framework DSPy, qui propose une approche déclarative et programmatique pour construire des pipelines LLM et RAG, est passé en version 3.5.0 le 10 novembre 2026.",
+        "url": "https://enterprisedna.co/directories/open-source/dspy"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Support GA de la Gateway API Kubernetes sur AWS",
+        "summary": "AWS a annoncé le support en disponibilité générale de la Gateway API Kubernetes dans son AWS Load Balancer Controller, une alternative standardisée aux ressources Ingress classiques.",
+        "url": "https://aws.amazon.com/tw/blogs/containers/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Les Docker Hardened Images deviennent gratuites",
+        "summary": "Docker a rendu gratuit son catalogue de plus de 1000 images de base durcies (Hardened Images), désormais disponibles sous licence open source.",
+        "url": "https://aws.amazon.com/tw/blogs/containers/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "API Platform publie des correctifs de fin d'année",
+        "summary": "API Platform a publié la version 5.0.14 le 11 décembre 2026 sur sa branche active, et la version 4.4 le 14 décembre 2026 avec des correctifs de sécurité sur l'ancienne branche 4.x.",
+        "url": "https://endoflife.date/api-platform"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "items": [
       {
@@ -843,41 +884,6 @@
         "title": "API Platform core v4.1.30 publié",
         "summary": "Cette version corrige un bug du sérialiseur lié à la validation de la classe IRI cible lors de la dénormalisation des relations.",
         "url": "https://api-platform.com/docs/v4.1/changelog/"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-06",
-    "items": [
-      {
-        "topic": "Java/Spring",
-        "title": "Spring Boot 4.1.1 publié",
-        "summary": "Cette version de maintenance de Spring Boot 4.1 apporte 98 corrections de bugs, des améliorations de documentation et des mises à jour de dépendances.",
-        "url": "https://spring.io/blog/2026/08/20/spring-boot-4-1-1-available-now/"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "Nvidia lance l'Open Agent Safety Platform",
-        "summary": "Construite avec une centaine de partenaires industriels, cette plateforme open source combine un runtime de gouvernance (OpenShell) et une télémétrie matérielle (Sentry) capable de mettre un agent IA en quarantaine en quelques millisecondes.",
-        "url": "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "Détection d'incidents reconstruite sur OpenTelemetry, Kafka et Flink pour Kubernetes",
-        "summary": "Un retour d'expérience publié début octobre 2026 décrit une refonte de la détection d'incidents sur Kubernetes combinant OpenTelemetry, Apache Kafka et Apache Flink, réduisant le temps de détection de 40 secondes à moins de 10 secondes.",
-        "url": "https://dev.to/vinlawz/devops-roundup-for-2026-10-04-edition-devto-update-test-2b27"
-      },
-      {
-        "topic": "Python/Django",
-        "title": "Django 6.2 : premiers détails des prochaines fonctionnalités",
-        "summary": "La newsletter Django News (numéro 357) détaille les premières pistes de Django 6.2, dont un nouvel utilitaire de gestionnaire de contexte asynchrone et un changement rendant la plupart des middlewares intégrés non-asynchrones par défaut pour réduire le coût des changements de contexte sous ASGI.",
-        "url": "https://daily.dev/posts/issue-357-malcolm-tredinnick-prize-nominations-and-django-6-2-features-a0deu09du"
-      },
-      {
-        "topic": "PHP/Symfony",
-        "title": "New in Symfony 8.2 : en-têtes Cache-Control ciblés et Cache-Status",
-        "summary": "Symfony 8.2 ajoute une méthode cacheControl() permettant de définir des règles de cache différentes par cache nommé (RFC 9213), ainsi qu'un en-tête Cache-Status (RFC 9211) activable en production via l'option cache_status.",
-        "url": "https://symfony.com/blog/new-in-symfony-8-2-targeted-cache-control-and-cache-status-headers"
       }
     ]
   }
