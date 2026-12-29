@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-29",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Spring Boot 4.0 approche de sa fin de support open source",
+        "summary": "La ligne Spring Boot 4.0, ainsi que Spring Security 7.0 et Spring Data 2025.1, cesse de recevoir des correctifs open source gratuits le 31 décembre 2026, les versions 4.1 et 4.2 restant supportées au-delà.",
+        "url": "https://www.herodevs.com/blog-posts/spring-boot-4-0-end-of-life"
+      },
+      {
+        "topic": "Java/Spring",
+        "title": "JDK 28 entre en phase de stabilisation",
+        "summary": "Le JDK 28 est passé en Rampdown Phase One avec la build 27 de ses versions d'accès anticipé, avec une sortie officielle attendue en mars 2027.",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "Anthropic publie Claude Opus 5.6 et Sonnet 5.6",
+        "summary": "Anthropic a lancé le 21 décembre 2026 les modèles Claude Opus 5.6 et Sonnet 5.6, Opus 5.6 obtenant un score de 65 sur un benchmark indépendant publié par Artificial Analysis.",
+        "url": "https://thursdai.news/releases/2026-12"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "LangChain publie son rapport annuel sur l'ingénierie des agents",
+        "summary": "La newsletter de décembre 2026 de LangChain présente le rapport 2027 State of Agent Engineering, basé sur plus de 1100 répondants, ainsi que de nouvelles fonctionnalités LangSmith Managed Agents et Engine Goals.",
+        "url": "https://langchain.com/blog/december-2026-langchain-newsletter"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Kubernetes 1.38 \"Lotus of the Heart\" est disponible",
+        "summary": "Kubernetes v1.38, publié le 16 décembre 2026 avec 69 améliorations, fait passer en version stable le redimensionnement de pods en place et le partitionnement de périphériques DRA, et introduit un nouveau cycle de release continu de 16 semaines.",
+        "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Une faille dans Docker Sandboxes exposait des clés API de fournisseurs IA",
+        "summary": "La vulnérabilité CVE-2026-136998, affectant treize intégrations de Docker Sandboxes dont Anthropic, OpenAI et GitHub, permettait de détourner des clés API via des kits d'agents malveillants; elle a été corrigée dans la version 0.55.0.",
+        "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Django corrige une faille critique d'injection SQL",
+        "summary": "La Django Software Foundation a publié le 2 décembre 2026 les versions 6.1.4, 6.0.11 et 5.2.20, corrigeant sept vulnérabilités dont une injection SQL critique référencée CVE-2026-132092 avec un score CVSS de 9.3.",
+        "url": "https://docs.djangoproject.com/en/6.0/releases/5.2.20/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "Symfony 8.2 enrichit son système d'expressions et ses traductions",
+        "summary": "Symfony 8.2 compile désormais ses expressions en PHP avec une nouvelle commande de lint, ajoute la gestion de chaînes de messages déclenchées en cascade, et améliore les traductions avec des domaines par défaut au niveau fichier dans Twig.",
+        "url": "https://symfony.com/blog/archives/2026/11"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "items": [
       {
@@ -843,41 +896,6 @@
         "title": "Symfony 8.2 ajoute le support des emails PGP/MIME signés et chiffrés",
         "summary": "Le composant Mime de Symfony 8.2 prend désormais en charge le chiffrement et la signature PGP/MIME (RFC 3156) des emails, en complément du S/MIME existant, via le binaire gpg, sans extension PHP additionnelle.",
         "url": "https://symfony.com/blog/new-in-symfony-8-2-pgp-mime-signed-and-encrypted-emails"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-08",
-    "items": [
-      {
-        "topic": "Java/Spring",
-        "title": "JEP 544 (AoT Code Compilation) ciblé pour JDK 28",
-        "summary": "Le JEP 544, qui vise la compilation anticipée de code pour réduire le temps de démarrage et de warmup des applications Java, est passé du statut Proposed to Target à Targeted pour JDK 28.",
-        "url": "https://www.infoq.com/news/2026/10/java-news-roundup-sep28-2026/"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "Microsoft présente l'Agent Framework, successeur de Semantic Kernel et AutoGen",
-        "summary": "Microsoft décrit cet Agent Framework comme la nouvelle génération unifiant Semantic Kernel et AutoGen, avec un agent harness et des agents hébergés dans des environnements sandbox.",
-        "url": "https://learn.microsoft.com/en-us/agent-framework/overview/"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "CNCF organise l'Observability Summit Europe à Prague",
-        "summary": "La CNCF a tenu le 5 octobre 2026 à Prague son premier Observability Summit Europe, avec plus de 25 sessions consacrées à l'Observability as Code, au monitoring synthétique automatisé et à l'usage du protocole MCP en observabilité.",
-        "url": "https://www.cncf.io/"
-      },
-      {
-        "topic": "Python/Django",
-        "title": "Django publie des correctifs de sécurité (6.1.2, 6.0.9, 5.2.18)",
-        "summary": "Le 6 octobre 2026, le projet Django a publié des versions corrigeant quatre failles de sécurité, dont un déni de service via des codes de langue trop longs et un contournement permettant à GDAL d'émettre des requêtes réseau via des lookups spatiaux.",
-        "url": "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/"
-      },
-      {
-        "topic": "PHP/Symfony",
-        "title": "Symfony 8.2 introduit un Compiled Event Dispatcher",
-        "summary": "Cette nouveauté de Symfony 8.2, publiée le 7 octobre 2026, compile les listeners d'événements dans un tableau PHP afin de réduire le coût d'initialisation du dispatcher et la mémoire utilisée.",
-        "url": "https://symfony.com/blog/"
       }
     ]
   }
