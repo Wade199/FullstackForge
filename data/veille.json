@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-31",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Apache TomEE 11 atteint la disponibilité générale",
+        "summary": "Apache TomEE 11 est passé en disponibilité générale et une première release candidate de la spécification Jakarta Agentic AI a été publiée dans la même période.",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "DSPy 3.5 réduit fortement l'empreinte d'installation",
+        "summary": "La version 3.5 du framework DSPy réduit la taille d'installation avec ses dépendances d'environ 207 Mio à environ 31 Mio et le nombre de paquets dépendants de 65 à 25, par rapport à la version 3.3.",
+        "url": "https://newreleases.io/project/github/stanfordnlp/dspy/release/3.5.0"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "Une lecture complète des documents par un agent concurrence le RAG par découpage",
+        "summary": "Une architecture d'agent qui recherche, planifie puis lit des documents entiers obtient de meilleurs résultats que le découpage et l'embedding classiques (chunk-and-embed) sur certains documents complexes à segmenter.",
+        "url": "https://www.deeplearning.ai/the-batch/tag/nov-13-2026"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Kubernetes 1.38 stabilise le redimensionnement de pods et le partitionnement GPU",
+        "summary": "Kubernetes v1.38, publié le 16 décembre 2026, fait passer en version stable le redimensionnement de ressources de pods en place, le partitionnement de GPU via Dynamic Resource Allocation, et le passage du streaming de SPDY vers WebSockets.",
+        "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Python 3.14.11 disponible",
+        "summary": "Cette version de maintenance de Python 3.14, publiée le 8 décembre 2026, permet au débogueur pdb de s'attacher à distance à un processus en cours d'exécution et remplace la signature PGP des archives officielles par Sigstore.",
+        "url": "https://www.python.org/downloads/release/python-31411/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "Symfony 8.2 restreint l'accès aux constantes dans ExpressionLanguage",
+        "summary": "Symfony 8.2 introduit la classe ConstantFunctionProvider et déprécie l'usage des fonctions constant() et enum() sans ce fournisseur, ces fonctions pouvant sinon lire n'importe quelle constante ou cas d'énumération de l'application ; une nouvelle commande lint:expressions est également ajoutée.",
+        "url": "https://symfony.com/doc/8.2/expression_language.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "items": [
       {
@@ -849,35 +890,6 @@
         "title": "Symfony 8.1.8 corrige deux failles de sécurité",
         "summary": "Cette version de maintenance, publiée le 29 septembre 2026 aux côtés de 7.4.20 et 6.4.47, lie les clés OIDC à leur émetteur et corrige une injection d'options ffprobe via des noms de fichiers vidéo.",
         "url": "https://github.com/symfony/symfony/releases/tag/v8.1.8"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-10",
-    "items": [
-      {
-        "topic": "IA/LLM",
-        "title": "Anthropic lance OSS Scanner, un scanner de vulnérabilités gratuit pour l'open source",
-        "summary": "Annoncé le 9 octobre 2026, cet outil opt-in utilise les modèles Claude pour effectuer des analyses de sécurité périodiques sur des projets open source, avec déjà 116 pull requests de correctifs soumises.",
-        "url": "https://thehackernews.com/2026/10/anthropic-launches-free-ai.html"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "Google lance un agent Gemini capable de router vers les modèles Claude",
-        "summary": "Dévoilé le 8 octobre 2026 lors de l'événement Gemini at Work, ce nouvel agent universel de Google Cloud traite questions, documents et code en routant les tâches vers les modèles Gemini ou Claude d'Anthropic, actuellement en préversion privée.",
-        "url": "https://fourweekmba.com/ai-googles-gemini-agent-will-route-work-to-anthropics-claude/"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "Kubernetes détaille le passage à cgroup v2",
-        "summary": "Un billet officiel du 6 octobre 2026 explique que depuis la version 1.35, le kubelet refuse par défaut de démarrer sur un nœud encore en cgroup v1, et que la mise à l'échelle verticale in-place de pods introduite en 1.36 nécessite cgroup v2 pour un calcul précis des ressources.",
-        "url": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "Kubernetes explore le swap mémoire pour densifier les nœuds",
-        "summary": "Un billet officiel du 5 octobre 2026 décrit comment le swap mémoire, passé en disponibilité générale depuis la version 1.34 et adossé à du stockage NVMe, permet de faire tourner jusqu'à trois fois plus de pods par nœud en déchargeant la mémoire inactive.",
-        "url": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/"
       }
     ]
   }
