@@ -1,5 +1,40 @@
 [
   {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "topic": "Java/Spring",
+        "title": "Oracle publie son patch de sécurité trimestriel, Spring corrige 58 CVE",
+        "summary": "Le Critical Patch Update d'Oracle de décembre 2026 ne comporte pas d'avis spécifique à Java SE, tandis que l'équipe Spring a corrigé un total de 58 CVE répartis sur plusieurs de ses projets à la même période.",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/"
+      },
+      {
+        "topic": "IA/LLM",
+        "title": "LangChain publie son rapport 2027 sur l'état de l'ingénierie des agents",
+        "summary": "Le rapport State of Agent Engineering 2027, basé sur plus de 1100 répondants ingénieurs et dirigeants IA, accompagne la sortie de LangSmith Managed Agents et d'une fonctionnalité Engine Goals.",
+        "url": "https://langchain.com/blog/december-2026-langchain-newsletter"
+      },
+      {
+        "topic": "DevOps/Cloud",
+        "title": "Une faille de Docker Sandboxes pouvait exposer des clés API OpenAI, Anthropic et GitHub",
+        "summary": "La vulnérabilité CVE-2026-136998 permettait à un kit d'agent tiers, après une première approbation, de rediriger vers un attaquant des clés API stockées globalement ; Docker l'a corrigée dans la version 0.55.0.",
+        "url": "https://www.infoworld.com/article/4255675/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html"
+      },
+      {
+        "topic": "Python/Django",
+        "title": "Django corrige sept vulnérabilités dont une injection SQL critique",
+        "summary": "Les versions Django 6.1.4, 6.0.11 et 5.2.20, publiées le 2 décembre 2026, corrigent sept vulnérabilités, dont une injection SQL critique référencée CVE-2026-132092 dans les lookups range et in.",
+        "url": "https://docs.djangoproject.com/en/stable/releases/6.1.4/"
+      },
+      {
+        "topic": "PHP/Symfony",
+        "title": "API Platform publie des correctifs de fin d'année sur ses branches 5.0 et 4.4",
+        "summary": "API Platform a publié la version 5.0.14 le 11 décembre 2026 sur sa branche stable ainsi qu'un correctif de sécurité 4.4.12 le 14 décembre 2026 sur son ancienne branche majeure.",
+        "url": "https://endoflife.date/api-platform"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "items": [
       {
@@ -861,35 +896,6 @@
         "title": "OpenAI déploie GPT-6 et une interface interactive dans ChatGPT",
         "summary": "Depuis le 7-8 octobre 2026, OpenAI déploie GPT-6 dans ChatGPT accompagné d'une \"Intelligent UI\" permettant d'inclure dans les réponses des éléments interactifs tels que boutons, graphiques éditables et diagrammes, générés via une bibliothèque de composants streamables.",
         "url": "https://letsdatascience.com/news/openai-brings-gpt-6-and-intelligent-ui-to-chatgpt-4f0d797c"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-11",
-    "items": [
-      {
-        "topic": "IA/LLM",
-        "title": "Anthropic met à jour sa politique d'usage 2026",
-        "summary": "Publiée le 8 octobre 2026, cette mise à jour annuelle interdit la cruauté gratuite envers Claude, encadre le suivi de personnes sans consentement et pose de nouvelles exigences pour les usages robotique, armement et élections.",
-        "url": "https://www.anthropic.com/news/2026-usage-policy-update"
-      },
-      {
-        "topic": "IA/LLM",
-        "title": "Anthropic étend son programme de vérification cyber à trois niveaux d'accès",
-        "summary": "Le 6 octobre 2026, Anthropic a fusionné son Cyber Verification Program avec Project Glasswing en trois niveaux (Defense Access, Red Team Access, Specialized Access) pour des équipes de sécurité vérifiées utilisant Claude Opus 5.5, Sonnet 5.5 et Mythos 5.1.",
-        "url": "https://www.csoonline.com/article/4231812/anthropic-widens-access-to-ai-cyber-capabilities-for-vetted-security-teams.html"
-      },
-      {
-        "topic": "DevOps/Cloud",
-        "title": "Première alpha de Kubernetes 1.38",
-        "summary": "Kubernetes v1.38.0-alpha.2, publié le 7 octobre 2026, marque le début du cycle de développement de la version 1.38, qui suivra la version stable 1.37 sortie en août 2026.",
-        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-alpha.2"
-      },
-      {
-        "topic": "PHP/Symfony",
-        "title": "Symfony 8.1.8 corrige deux failles de sécurité",
-        "summary": "Cette version de maintenance, publiée le 29 septembre 2026 aux côtés de 7.4.20 et 6.4.47, lie les clés OIDC à leur émetteur et corrige une injection d'options ffprobe via des noms de fichiers vidéo.",
-        "url": "https://github.com/symfony/symfony/releases/tag/v8.1.8"
       }
     ]
   }
